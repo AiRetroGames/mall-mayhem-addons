@@ -1,10 +1,10 @@
 # DR: Mall Mayhem — add-on source
 
-Source code for the compiled files inside **DR: Mall Mayhem v0.1.1** (`DR-Mall-Mayhem-v0.1.1-win64-nexus.zip` on Nexus Mods, `DR-Mall-Mayhem-v0.1.1-win64.zip` on romtoolkit.com), a free fan-made mod tool for Dead Rising (2016, Steam PC) by RetroNick / RomToolKit.
+Source code for the compiled files inside **DR: Mall Mayhem v0.1.2** (`DR-Mall-Mayhem-v0.1.2-win64-nexus.zip` on Nexus Mods, `DR-Mall-Mayhem-v0.1.2-win64.zip` on romtoolkit.com), a free fan-made mod tool for Dead Rising (2016, Steam PC) by RetroNick / RomToolKit.
 
 - Download: https://romtoolkit.com/mall-mayhem/
-- Nexus zip SHA-256: `7a930c570c18a81b8eeab680bee3611395a37f4d059b872f92a9ebd326ded277` (never goes online: no update check)
-- Site zip SHA-256: `ae2c8c2828dbe705691ac1becefbe8a6959e7a38b3bae814deaf215354f69244` (can check romtoolkit.com for updates)
+- Nexus zip SHA-256: `90f77f88b5d3f20d15e201f6821f3c1ecb7eaab9c6fdcba47a16e6bfa7b2d4e7` (never goes online: no update check)
+- Site zip SHA-256: `d5f53d1627fbb1239863d79a27002c97e2ad7ed969f042b8ed7e3e39518d7f8d` (can check romtoolkit.com for updates)
 
 Not affiliated with or endorsed by Capcom. Dead Rising is a trademark of Capcom. No game files are included here or in the zip.
 
@@ -38,7 +38,7 @@ The C# starter, with the .NET Framework compiler (`C:\Windows\Microsoft.NET\Fram
 csc /nologo /platform:x64 /target:winexe /out:DeadRisingLauncher.exe launcher/DrexStart.cs
 ```
 
-## SHA-256 of the compiled files in the v0.1.1 zips
+## SHA-256 of the compiled files in the v0.1.2 zips
 
 ```
 3deb1dd903635650a484d9c240da49956a3b93c8e6ed62ed64f94eafd437c017  app/data/scoopclock/scoopclock.dll
